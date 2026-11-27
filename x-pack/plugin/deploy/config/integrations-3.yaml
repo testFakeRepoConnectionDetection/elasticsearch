@@ -1,0 +1,12 @@
+# Downstream and upstream integrations.
+integrations:
+  field_trials:
+    endpoint: "field-trials.browser-infra:8080"
+  sepa_hub:
+    url: https://sepa-hub.fr.bank.internal/api/v2/hub
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+  images:
+    registry: registry.platform.bank.internal
+datasource:
+  url: jdbc:postgresql://search-platform-db.search-platform.svc.cluster.local:5432/search_platform

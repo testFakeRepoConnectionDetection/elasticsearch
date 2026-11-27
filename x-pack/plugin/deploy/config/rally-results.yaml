@@ -1,0 +1,8 @@
+# rally-results service settings
+rally_results:
+  mq:
+    listener:
+      queue: SEARCH_PLATFORM.RALLY_RESULTS.REQUEST
+      concurrency: 4
+  datasource:
+    url: jdbc:postgresql://search-platform-db.search-platform.svc.cluster.local:5432/search_platform

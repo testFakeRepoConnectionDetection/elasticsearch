@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: metrics-relay
+  namespace: observability
+  labels:
+    app: metrics-relay
+spec:
+  selector:
+    app: metrics-relay
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080

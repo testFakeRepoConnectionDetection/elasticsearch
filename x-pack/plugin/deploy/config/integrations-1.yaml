@@ -1,0 +1,19 @@
+# Downstream and upstream integrations.
+integrations:
+  quota_api_legacy:
+    # url: http://quota-api.kube-platform.svc.cluster.local:8080/api/v1/runs  (decommissioned in 2025, see INFRA-2231)
+    enabled: false
+  lnt_results:
+    target: sftp://xfer-ap.bank.internal/inbound/lnt-results/
+  perf_ingest:
+    consumer:
+      topics:
+        - kernel-ci.perf-ingest.events.v1
+  perf_lab:
+    url: http://perf-lab.dotnet-eng.svc.cluster.local:8080/api/v1/runs
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+  images:
+    registry: registry.platform.bank.internal
+datasource:
+  url: jdbc:postgresql://search-platform-db.search-platform.svc.cluster.local:5432/search_platform

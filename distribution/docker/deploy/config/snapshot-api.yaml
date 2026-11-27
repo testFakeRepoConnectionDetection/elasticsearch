@@ -1,0 +1,8 @@
+# snapshot-api service settings
+snapshot_api:
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+    producer:
+      topic: search-platform.snapshot-api.events.v1
+  datasource:
+    url: jdbc:postgresql://search-platform-db.search-platform.svc.cluster.local:5432/search_platform
